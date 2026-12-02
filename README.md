@@ -1,7 +1,6 @@
 <!-- omit in toc -->
 # Building a Complex, Production-Ready RAG System
 
-You can follow me on medium: [Fareed Khan](https://medium.com/@fareedkhandev)
 
 Building a production-ready RAG system involves a series of thoughtful and iterative steps.
 
